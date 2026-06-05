@@ -92,14 +92,16 @@ def fig_m1_ablation():
     m, s = seed_mean_std(A); bars.append(("A: solo (N=1)", m, s, BLUE))
     for N in (4, 10, 25, 50):
         m, s = seed_mean_std(B[str(N)]); bars.append((f"B: joint (N={N})", m, s, GREEN))
-    for ck, lab in (("C1", "C1: freeze read-only"), ("C2", "C2: remove helpers"), ("C3", "C3: fresh solo")):
+    # Only C2 is a Table 5 / §6.1 condition; C1 (freeze read-only) and C3 (fresh solo)
+    # are not in the table or protocol and are excluded from the plot (source data kept).
+    for ck, lab in (("C2", "C2: remove helpers"),):
         m, s = seed_mean_std(C[ck]); bars.append((lab, m, s, ORANGE))
     dv = [x["mat1_mae_after"] for x in D.values()]
     bars.append(("D: add helpers", float(np.mean(dv)), float(np.std(dv)), PURPLE))
-    # sanity gate vs Table 5
-    by = {b[0].split(":")[0].replace("\n", ""): b[1] for b in bars}
+    # sanity gate vs Table 5 (7 bars: A, B-4, B-10, B-25, B-50, C2, D)
+    assert len(bars) == 7, f"expected 7 bars, got {len(bars)}"
     assert abs(bars[0][1] - 0.032) < 0.002 and abs(bars[4][1] - 0.015) < 0.002, bars
-    assert abs(bars[6][1] - 0.018) < 0.002 and abs(bars[8][1] - 0.021) < 0.002, bars
+    assert abs(bars[5][1] - 0.018) < 0.002 and abs(bars[6][1] - 0.021) < 0.002, bars
 
     fig, ax = plt.subplots(figsize=(TEXTWIDTH_IN, TEXTWIDTH_IN * 0.46))
     x = np.arange(len(bars))
