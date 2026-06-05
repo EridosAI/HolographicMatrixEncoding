@@ -18,15 +18,17 @@ This repository covers two complementary studies of the same encoding principle:
   multi-seed stability of the continual-update loop. Code in
   [`paper1_cartesian/`](paper1_cartesian/).
 
-- **Paper 2 (cylindrical substrate, in preparation)** — cooperative encoding via
-  K-dimensional rotational addressing with modal FFT readout. Code release pending;
-  see [`paper2_cylindrical/`](paper2_cylindrical/) for status.
+- **Paper 2 (cylindrical substrate; code released, preprint pending)** — cooperative
+  encoding via K-dimensional rotational addressing with modal FFT readout; exact
+  Fourier-mode addressing removes Paper 1's capacity cliff, and 64 matrices co-store in
+  one four-rotation volume at ~0.01 MAE. Code and reproduction instructions in
+  [`paper2_cylindrical/`](paper2_cylindrical/).
 
 ## Papers
 
 - Paper 1: *Holographic Matrix Encoding via Continually-Updated Wave-Optical Substrates* —
   arXiv:XXXX.XXXXX *(link pending hold release)*
-- Paper 2: *Cooperative Encoding in Multi-Rotational Wave-Optical Substrates* — in preparation
+- Paper 2: *Cooperative Encoding in Multi-Rotational Wave-Optical Substrates* — code released; preprint pending (arXiv ID TBD)
 
 ## Repository structure
 
@@ -37,7 +39,7 @@ HolographicMatrixEncoding/
 ├── .gitignore
 ├── requirements.txt         pinned numerical stack
 ├── paper1_cartesian/        Paper 1 code, multi-seed wrappers, figure scripts
-└── paper2_cylindrical/      placeholder; code release pending
+└── paper2_cylindrical/      Paper 2 code (cylindrical/modal-FFT), runners, figure scripts
 ```
 
 ## Quick start

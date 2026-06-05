@@ -1,7 +1,9 @@
-# Bit-reproducibility for Paper 1 results depends on this exact stack
+# Bit-reproducibility for the Paper 1 and Paper 2 results depends on this exact stack
 # (FFT arithmetic ordering changes between PyTorch / CUDA versions).
-# These are the versions used to produce the committed FU-6A / FU-6B checkpoints
-# and the wide-volume / quantisation sweep results.
+# These are the versions used to produce the committed Paper 1 FU-6A / FU-6B checkpoints
+# and wide-volume / quantisation sweeps, and the Paper 2 cylindrical K-rotation sweeps
+# (run_h100_krot.py / run_fix3.py / run_4r_n64_h100.py) and figure scripts.
+# Paper 2 adds no new dependencies beyond this stack.
 
 torch==2.10.0
 numpy==2.4.2
