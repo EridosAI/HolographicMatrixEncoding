@@ -22,7 +22,21 @@ This repository covers two complementary studies of the same encoding principle:
   encoding via K-dimensional rotational addressing with modal FFT readout; exact
   Fourier-mode addressing removes Paper 1's capacity cliff, and 64 matrices co-store in
   one four-rotation volume at ~0.01 MAE. Code and reproduction instructions in
-  [`paper2_cylindrical/`](paper2_cylindrical/).
+  [`paper2_cylindrical/`](paper2_cylindrical/). **See the
+  [correction (August 2026)](paper2_correction/) regarding the constructive-cooperation
+  claim.**
+
+## Correction (August 2026) — Paper 2
+
+Post-publication audits show that Paper 2's **constructive** cooperation claim —
+that adding helper channels improves an existing encoding *below its converged
+solo optimum* (Table 5: Phase D, B-50 vs solo) — is not supported once the solo
+baseline is fairly tuned (learning-rate grid, restarts, larger budget). The
+improvement is attributable to under-optimization of the solo baseline.
+**Non-destructive cooperation, all addressing/capacity/aliasing results, and the
+multi-channel co-storage demonstrations stand unchanged.** The correction note,
+audit summaries, metrics, and figures are in
+[`paper2_correction/`](paper2_correction/).
 
 ## Papers
 

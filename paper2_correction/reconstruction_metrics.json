@@ -1,0 +1,577 @@
+{
+  "stage0": {
+    "verdict": "EDIT_BLOCKED_CD2",
+    "reason": "Table-5 runner not identifiable in the CM3 archive (spec 1 clause)",
+    "table5_source": "results/paper2_mechanism_v2 M1v2 (DN_MAX=0.1, RTX 3090 remote, 2026-03-29)",
+    "seeds_original": [
+      42,
+      123,
+      456
+    ],
+    "published_vs_archive": {
+      "A_solo": {
+        "published": 0.032,
+        "archive_mean": 0.0316,
+        "archive_std": 0.0021
+      },
+      "B50": {
+        "published": 0.015,
+        "archive_mean": 0.0152,
+        "archive_std": 0.0031
+      },
+      "C2": {
+        "published": 0.018,
+        "archive_mean": 0.0179,
+        "archive_std": 0.0003
+      },
+      "D_after": {
+        "published": 0.021,
+        "archive_mean": 0.0207,
+        "archive_std": 0.0016
+      }
+    },
+    "phase_d_per_seed": {
+      "42": {
+        "before": 0.029631,
+        "after": 0.020022
+      },
+      "123": {
+        "before": 0.029983,
+        "after": 0.019214
+      },
+      "456": {
+        "before": 0.034794,
+        "after": 0.022916
+      }
+    },
+    "harvested_phase_d": {
+      "warm_start": "Phase-A end state",
+      "n_helpers": 24,
+      "budget_iters": 2000,
+      "early_stop": "none observed",
+      "reported_metric": "final/stop-state mat1 MAE (not best snapshot)",
+      "c2_context": {
+        "lr": 0.0001,
+        "iters": 500
+      }
+    },
+    "cd1_assumption_gap": {
+      "budget": "CD-1 gave 3000 iters vs original 2000",
+      "reporting": "CD-1 best-by-loss snapshot both arms vs original final-state"
+    },
+    "step0_identity": {
+      "original_M1v2_A_s42_step0_worst_mae": 0.7172,
+      "cd1_splain_s42_step0_ch1_mae": 0.7172
+    },
+    "surviving_evidence": [
+      "forward model byte-identical to public canonical (52850f93)",
+      "config byte-identical (dcf71ecb)",
+      "shared_targets.pt verbatim",
+      "phase checkpoints A/B25 x3 seeds",
+      "step-detailed logs",
+      "per-seed phase JSONs"
+    ],
+    "stages_1_3": "NOT RUN (not a negative result)"
+  },
+  "recon_A_s42": {
+    "run_id": "recon-A-s42",
+    "final_mat1": 0.035706810653209686,
+    "final_worst": 0.035706810653209686,
+    "stop_step": 1432,
+    "best_mat1_diag": 0.02505193091928959,
+    "best_worst_diag": 0.02505193091928959,
+    "best_step_diag": 632,
+    "trace": [
+      {
+        "step": 0,
+        "worst": 0.7171931862831116,
+        "mat1": 0.7171931862831116
+      },
+      {
+        "step": 500,
+        "worst": 0.025280004367232323,
+        "mat1": 0.025280004367232323
+      },
+      {
+        "step": 1000,
+        "worst": 0.032303839921951294,
+        "mat1": 0.032303839921951294
+      }
+    ],
+    "wall_s": 26.8,
+    "phase": "A",
+    "seed": 42
+  },
+  "recon_A_s123": {
+    "run_id": "recon-A-s123",
+    "final_mat1": 0.035706810653209686,
+    "final_worst": 0.035706810653209686,
+    "stop_step": 1432,
+    "best_mat1_diag": 0.02505193091928959,
+    "best_worst_diag": 0.02505193091928959,
+    "best_step_diag": 632,
+    "trace": [
+      {
+        "step": 0,
+        "worst": 0.7171931862831116,
+        "mat1": 0.7171931862831116
+      },
+      {
+        "step": 500,
+        "worst": 0.025280004367232323,
+        "mat1": 0.025280004367232323
+      },
+      {
+        "step": 1000,
+        "worst": 0.032303839921951294,
+        "mat1": 0.032303839921951294
+      }
+    ],
+    "wall_s": 26.9,
+    "phase": "A",
+    "seed": 123
+  },
+  "recon_A_s456": {
+    "run_id": "recon-A-s456",
+    "final_mat1": 0.035706810653209686,
+    "final_worst": 0.035706810653209686,
+    "stop_step": 1432,
+    "best_mat1_diag": 0.02505193091928959,
+    "best_worst_diag": 0.02505193091928959,
+    "best_step_diag": 632,
+    "trace": [
+      {
+        "step": 0,
+        "worst": 0.7171931862831116,
+        "mat1": 0.7171931862831116
+      },
+      {
+        "step": 500,
+        "worst": 0.025280004367232323,
+        "mat1": 0.025280004367232323
+      },
+      {
+        "step": 1000,
+        "worst": 0.032303839921951294,
+        "mat1": 0.032303839921951294
+      }
+    ],
+    "wall_s": 26.2,
+    "phase": "A",
+    "seed": 456
+  },
+  "recon_D_s42": {
+    "run_id": "recon-D-s42",
+    "final_mat1": 0.018864890560507774,
+    "final_worst": 0.04886096715927124,
+    "stop_step": 1999,
+    "best_mat1_diag": 0.01814083382487297,
+    "best_worst_diag": 0.04793950915336609,
+    "best_step_diag": 1990,
+    "trace": [
+      {
+        "step": 0,
+        "worst": 0.9238185882568359,
+        "mat1": 0.035706810653209686
+      },
+      {
+        "step": 500,
+        "worst": 0.061074819415807724,
+        "mat1": 0.02359796315431595
+      },
+      {
+        "step": 1000,
+        "worst": 0.05245373770594597,
+        "mat1": 0.020781101658940315
+      },
+      {
+        "step": 1500,
+        "worst": 0.050414882600307465,
+        "mat1": 0.021119099110364914
+      },
+      {
+        "step": 1999,
+        "worst": 0.04886096715927124,
+        "mat1": 0.018864890560507774
+      }
+    ],
+    "wall_s": 946.3,
+    "phase": "D",
+    "seed": 42,
+    "before_mat1": 0.035706810653209686
+  },
+  "recon_D_s123": {
+    "run_id": "recon-D-s123",
+    "final_mat1": 0.018864890560507774,
+    "final_worst": 0.04886096715927124,
+    "stop_step": 1999,
+    "best_mat1_diag": 0.01814083382487297,
+    "best_worst_diag": 0.04793950915336609,
+    "best_step_diag": 1990,
+    "trace": [
+      {
+        "step": 0,
+        "worst": 0.9238185882568359,
+        "mat1": 0.035706810653209686
+      },
+      {
+        "step": 500,
+        "worst": 0.061074819415807724,
+        "mat1": 0.02359796315431595
+      },
+      {
+        "step": 1000,
+        "worst": 0.05245373770594597,
+        "mat1": 0.020781101658940315
+      },
+      {
+        "step": 1500,
+        "worst": 0.050414882600307465,
+        "mat1": 0.021119099110364914
+      },
+      {
+        "step": 1999,
+        "worst": 0.04886096715927124,
+        "mat1": 0.018864890560507774
+      }
+    ],
+    "wall_s": 944.8,
+    "phase": "D",
+    "seed": 123,
+    "before_mat1": 0.035706810653209686
+  },
+  "recon_D_s456": {
+    "run_id": "recon-D-s456",
+    "final_mat1": 0.018864890560507774,
+    "final_worst": 0.04886096715927124,
+    "stop_step": 1999,
+    "best_mat1_diag": 0.01814083382487297,
+    "best_worst_diag": 0.04793950915336609,
+    "best_step_diag": 1990,
+    "trace": [
+      {
+        "step": 0,
+        "worst": 0.9238185882568359,
+        "mat1": 0.035706810653209686
+      },
+      {
+        "step": 500,
+        "worst": 0.061074819415807724,
+        "mat1": 0.02359796315431595
+      },
+      {
+        "step": 1000,
+        "worst": 0.05245373770594597,
+        "mat1": 0.020781101658940315
+      },
+      {
+        "step": 1500,
+        "worst": 0.050414882600307465,
+        "mat1": 0.021119099110364914
+      },
+      {
+        "step": 1999,
+        "worst": 0.04886096715927124,
+        "mat1": 0.018864890560507774
+      }
+    ],
+    "wall_s": 948.5,
+    "phase": "D",
+    "seed": 456,
+    "before_mat1": 0.035706810653209686
+  },
+  "reconstruction_gates": {
+    "G1": true,
+    "G2i": false,
+    "G2ii": true,
+    "G3": true,
+    "RECONSTRUCTION_VALID": false,
+    "splain_mean": 0.035706810653209686,
+    "pd25_mean": 0.018864890560507774,
+    "checks": [
+      {
+        "gate": "G1",
+        "what": "A s42 step0 mat1",
+        "value": 0.7171931862831116,
+        "ref": 0.7172,
+        "band": "<=1e-3 rel",
+        "pass": true
+      },
+      {
+        "gate": "G1",
+        "what": "A s123 step0 mat1",
+        "value": 0.7171931862831116,
+        "ref": 0.7172,
+        "band": "<=1e-3 rel",
+        "pass": true
+      },
+      {
+        "gate": "G1",
+        "what": "A s456 step0 mat1",
+        "value": 0.7171931862831116,
+        "ref": 0.7172,
+        "band": "<=1e-3 rel",
+        "pass": true
+      },
+      {
+        "gate": "G2i",
+        "what": "A s42 step500 mat1",
+        "value": 0.025280004367232323,
+        "ref": 0.0265,
+        "band": "5%",
+        "pass": true
+      },
+      {
+        "gate": "G2i",
+        "what": "A s42 step1000 mat1",
+        "value": 0.032303839921951294,
+        "ref": 0.0314,
+        "band": "5%",
+        "pass": true
+      },
+      {
+        "gate": "G2i",
+        "what": "D s42 step0 mat1",
+        "value": 0.035706810653209686,
+        "ref": 0.0296,
+        "band": "5%",
+        "pass": false
+      },
+      {
+        "gate": "G2i",
+        "what": "D s42 step500 mat1",
+        "value": 0.02359796315431595,
+        "ref": 0.0264,
+        "band": "5%",
+        "pass": false
+      },
+      {
+        "gate": "G2i",
+        "what": "D s42 step1000 mat1",
+        "value": 0.020781101658940315,
+        "ref": 0.0194,
+        "band": "5%",
+        "pass": false
+      },
+      {
+        "gate": "G2i",
+        "what": "D s42 step0 worst",
+        "value": 0.9238185882568359,
+        "ref": 0.9212,
+        "band": "5%",
+        "pass": true
+      },
+      {
+        "gate": "G2i",
+        "what": "D s42 step500 worst",
+        "value": 0.061074819415807724,
+        "ref": 0.068,
+        "band": "5%",
+        "pass": false
+      },
+      {
+        "gate": "G2i",
+        "what": "D s42 step1000 worst",
+        "value": 0.05245373770594597,
+        "ref": 0.0563,
+        "band": "5%",
+        "pass": false
+      },
+      {
+        "gate": "G2i",
+        "what": "A s123 step500 mat1",
+        "value": 0.025280004367232323,
+        "ref": 0.0256,
+        "band": "5%",
+        "pass": true
+      },
+      {
+        "gate": "G2i",
+        "what": "A s123 step1000 mat1",
+        "value": 0.032303839921951294,
+        "ref": 0.0315,
+        "band": "5%",
+        "pass": true
+      },
+      {
+        "gate": "G2i",
+        "what": "D s123 step0 mat1",
+        "value": 0.035706810653209686,
+        "ref": 0.03,
+        "band": "5%",
+        "pass": false
+      },
+      {
+        "gate": "G2i",
+        "what": "D s123 step500 mat1",
+        "value": 0.02359796315431595,
+        "ref": 0.0249,
+        "band": "5%",
+        "pass": false
+      },
+      {
+        "gate": "G2i",
+        "what": "D s123 step1000 mat1",
+        "value": 0.020781101658940315,
+        "ref": 0.0212,
+        "band": "5%",
+        "pass": true
+      },
+      {
+        "gate": "G2i",
+        "what": "D s123 step0 worst",
+        "value": 0.9238185882568359,
+        "ref": 0.9192,
+        "band": "5%",
+        "pass": true
+      },
+      {
+        "gate": "G2i",
+        "what": "D s123 step500 worst",
+        "value": 0.061074819415807724,
+        "ref": 0.0692,
+        "band": "5%",
+        "pass": false
+      },
+      {
+        "gate": "G2i",
+        "what": "D s123 step1000 worst",
+        "value": 0.05245373770594597,
+        "ref": 0.0595,
+        "band": "5%",
+        "pass": false
+      },
+      {
+        "gate": "G2i",
+        "what": "A s456 step500 mat1",
+        "value": 0.025280004367232323,
+        "ref": 0.0276,
+        "band": "5%",
+        "pass": false
+      },
+      {
+        "gate": "G2i",
+        "what": "A s456 step1000 mat1",
+        "value": 0.032303839921951294,
+        "ref": 0.0366,
+        "band": "5%",
+        "pass": false
+      },
+      {
+        "gate": "G2i",
+        "what": "D s456 step0 mat1",
+        "value": 0.035706810653209686,
+        "ref": 0.0348,
+        "band": "5%",
+        "pass": true
+      },
+      {
+        "gate": "G2i",
+        "what": "D s456 step500 mat1",
+        "value": 0.02359796315431595,
+        "ref": 0.0269,
+        "band": "5%",
+        "pass": false
+      },
+      {
+        "gate": "G2i",
+        "what": "D s456 step1000 mat1",
+        "value": 0.020781101658940315,
+        "ref": 0.0258,
+        "band": "5%",
+        "pass": false
+      },
+      {
+        "gate": "G2i",
+        "what": "D s456 step0 worst",
+        "value": 0.9238185882568359,
+        "ref": 0.9222,
+        "band": "5%",
+        "pass": true
+      },
+      {
+        "gate": "G2i",
+        "what": "D s456 step500 worst",
+        "value": 0.061074819415807724,
+        "ref": 0.0638,
+        "band": "5%",
+        "pass": true
+      },
+      {
+        "gate": "G2i",
+        "what": "D s456 step1000 worst",
+        "value": 0.05245373770594597,
+        "ref": 0.0599,
+        "band": "5%",
+        "pass": false
+      },
+      {
+        "gate": "G2ii",
+        "what": "A s42 final",
+        "value": 0.035706810653209686,
+        "ref": 0.029462,
+        "band": "25%",
+        "pass": true
+      },
+      {
+        "gate": "G2ii",
+        "what": "D s42 final",
+        "value": 0.018864890560507774,
+        "ref": 0.020022,
+        "band": "25%",
+        "pass": true
+      },
+      {
+        "gate": "G2ii",
+        "what": "A s123 final",
+        "value": 0.035706810653209686,
+        "ref": 0.03077,
+        "band": "25%",
+        "pass": true
+      },
+      {
+        "gate": "G2ii",
+        "what": "D s123 final",
+        "value": 0.018864890560507774,
+        "ref": 0.019214,
+        "band": "25%",
+        "pass": true
+      },
+      {
+        "gate": "G2ii",
+        "what": "A s456 final",
+        "value": 0.035706810653209686,
+        "ref": 0.034527,
+        "band": "25%",
+        "pass": true
+      },
+      {
+        "gate": "G2ii",
+        "what": "D s456 final",
+        "value": 0.018864890560507774,
+        "ref": 0.022916,
+        "band": "25%",
+        "pass": true
+      },
+      {
+        "gate": "G3",
+        "what": "S-plain mean in bracket",
+        "value": 0.035706810653209686,
+        "ref": [
+          0.021,
+          0.048
+        ],
+        "band": "in",
+        "pass": true
+      },
+      {
+        "gate": "G3",
+        "what": "PD-25 mean < S-plain mean",
+        "value": 0.018864890560507774,
+        "ref": 0.035706810653209686,
+        "band": "<",
+        "pass": true
+      }
+    ]
+  }
+}

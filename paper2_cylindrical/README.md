@@ -1,5 +1,12 @@
 # Paper 2: Cooperative Encoding — Cylindrical / Multi-Rotational Substrate
 
+> **Correction (August 2026):** the *constructive* cooperation claim (Table 5:
+> Phase D helper-addition and B-50 vs solo) is not supported once the solo
+> baseline is fairly tuned; see [`../paper2_correction/`](../paper2_correction/)
+> for the correction note and audit evidence. Non-destructive cooperation and
+> the addressing/capacity/aliasing results are unaffected.
+
+
 Code and reproduction instructions for **Paper 2**, the cylindrical multi-rotational
 study: cooperative encoding, structurally exact Fourier-mode addressing, the modal-FFT
 readout required at K ≥ 3, and K-rotational scaling up to 64 matrices co-stored in one
